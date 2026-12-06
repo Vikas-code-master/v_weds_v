@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vikas &amp; Vindhya</title>
-<meta name="description" content="शुभ विवाह — चि0 विकास गुप्ता संग आयु0 कु0 विंध्या गुप्ता · सोमवार, 30 नवम्बर 2026 · शौर्य मैरेज हाल, देवरिया">
+<title>Sandeep &amp; Ankita</title>
+<meta name="description" content="शुभ विवाह — चि0 संदीप चौधरी संग आयु0 कु0 अंकिता चौधरी · मंगलवार, 2 फरवरी 2027 · बस्ती (उ0प्र0)">
 <meta name="theme-color" content="#170b1f">
-<meta property="og:title" content="Vikas &amp; Vindhya — Wedding Invitation">
-<meta property="og:description" content="सोमवार, 30 नवम्बर 2026 · शौर्य मैरेज हाल, देवरिया">
+<meta property="og:title" content="Sandeep &amp; Ankita — Wedding Invitation">
+<meta property="og:description" content="मंगलवार, 2 फरवरी 2027 · बस्ती (उ0प्र0)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&family=Kalam&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Parisienne&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&family=Kalam&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #170b1f;
@@ -31,7 +31,8 @@
     --hindi: "Tiro Devanagari Hindi", serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  img, iframe, svg { max-width: 100%; }
   body {
     margin: 0;
     background: var(--bg);
@@ -40,7 +41,7 @@
     font-size: 15px;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    overflow-x: hidden; overflow-x: clip;
   }
   body.locked { overflow: hidden; }
   h1, h2, h3 { font-weight: 400; margin: 0; }
@@ -52,7 +53,7 @@
   /* couple photo, fades darker as the guest scrolls (--photo set from JS) */
   .backdrop .photo {
     position: absolute; inset: 0;
-    background: url("bg.jpg") 52% 35% / cover no-repeat;
+    background: url("couple-sm.jpg") 50% 30% / cover no-repeat;
     opacity: var(--photo, .6);
     transform: scale(1.04);
     transition: opacity .25s linear;
@@ -81,8 +82,8 @@
   }
 
   /* ---------- shared ---------- */
-  .wrap { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; padding: 0 18px; }
-  section { padding: 90px 0 0; text-align: center; }
+  .wrap { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); }
+  section { padding: clamp(64px, 14vw, 90px) 0 0; text-align: center; }
   .eyebrow { font-family: var(--sans); font-weight: 600; font-size: 11.5px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
   .h2 { font-family: var(--caps); font-size: clamp(30px, 8vw, 40px); line-height: 1.2; color: var(--text); margin-top: 10px; }
   .lede { font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--muted); margin: 10px auto 0; max-width: 440px; line-height: 1.5; }
@@ -91,6 +92,7 @@
   .divider::after { transform: scaleX(-1); }
   .divider svg { width: 34px; height: 20px; flex: none; }
   .script { font-family: var(--script); font-weight: 400; }
+  .script .cap-a { font-family: "Parisienne", var(--script); font-size: 1.04em; }
   .gold-text {
     background: linear-gradient(100deg, #b8893f, #f5dca6 35%, #e2b86f 55%, #fff1cf 70%, #b8893f);
     background-size: 220% 100%;
@@ -132,7 +134,7 @@
   /* ---------- 1. intro ---------- */
   .intro {
     position: fixed; inset: 0; z-index: 60;
-    display: grid; place-items: center; text-align: center; padding: 24px;
+    display: grid; place-items: center; text-align: center; padding: 24px 16px; overflow-y: auto;
     background:
       radial-gradient(circle at 50% 42%, rgba(226, 184, 111, .16), transparent 35%),
       linear-gradient(180deg, rgba(29, 14, 36, .78), rgba(20, 10, 27, .88));
@@ -140,7 +142,7 @@
   }
   .intro.gone { opacity: 0; transform: scale(1.06); pointer-events: none; }
   .intro .eyebrow { color: var(--gold-l); }
-  .mandala-box { position: relative; width: 210px; height: 210px; margin: 30px auto 26px; }
+  .mandala-box { position: relative; width: min(210px, 56vw, 32vh); aspect-ratio: 1; height: auto; margin: clamp(16px, 4vh, 30px) auto clamp(14px, 3.5vh, 26px); }
   .mandala-box::before { content: ""; position: absolute; inset: -30px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 220, 166, .32), transparent 62%); animation: pulse 3.4s ease-in-out infinite; }
   @keyframes pulse { 50% { opacity: .55; scale: 1.06; } }
   .mandala { position: relative; width: 100%; height: 100%; animation: spin 60s linear infinite; }
@@ -154,19 +156,19 @@
   .intro .shri { font-family: var(--hindi); color: var(--gold); font-size: 14px; margin-bottom: 14px; opacity: .85; }
 
   /* ---------- 2. hero ---------- */
-  .hero { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 60px 0 40px; position: relative; }
+  .hero { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 60px 0 40px; position: relative; }
   .hero-mandala { position: absolute; left: 50%; top: 46%; width: min(150vw, 720px); aspect-ratio: 1; translate: -50% -50%; opacity: .14; pointer-events: none; }
   .hero-mandala .mandala { animation-duration: 140s; }
   .hero .shri { font-family: var(--hindi); color: var(--gold); font-size: 16px; }
   .hero .om, .hero .shri, .hero .eyebrow, .hero .hi-names, .hero .when, .hero .invite, .hero .scroll-cue { text-shadow: 0 2px 14px rgba(10, 4, 14, .9), 0 0 2px rgba(10, 4, 14, .6); }
   .hero h1, .intro .names { filter: drop-shadow(0 2px 10px rgba(10, 4, 14, .85)); }
   .hero .om { font-family: var(--hindi); font-size: 46px; line-height: 1; color: var(--gold); margin-bottom: 8px; }
-  .hero h1 { font-size: clamp(56px, 16vw, 96px); line-height: 1.52; margin: 18px 0 4px; padding: 0 .15em; }
+  .hero h1 { font-size: clamp(44px, 14.5vw, 96px); overflow-wrap: anywhere; line-height: 1.52; margin: 18px 0 4px; padding: 0 .15em; }
   .hero h1 .amp { font-size: .55em; padding: 0 .1em; }
   .hero .hi-names { font-family: var(--hindi); font-size: 17px; color: var(--gold-l); }
   .hero .when { font-family: var(--sans); font-weight: 600; font-size: 12.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--text); margin-top: 22px; }
   .hero .when span { color: var(--gold); padding: 0 .5em; }
-  .hero .invite { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--muted); max-width: 420px; margin: 20px auto 0; line-height: 1.5; }
+  .hero .invite { font-family: var(--serif); font-style: italic; font-size: clamp(17px, 4.6vw, 20px); color: var(--muted); max-width: 420px; margin: 20px auto 0; line-height: 1.5; }
   .scroll-cue { display: inline-block; margin-top: 46px; font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
   .scroll-cue::before { content: "↓"; display: block; font-size: 16px; color: var(--gold); animation: bob 1.8s ease-in-out infinite; }
   @keyframes bob { 50% { transform: translateY(6px); } }
@@ -178,20 +180,20 @@
 
   /* ---------- 3. couple ---------- */
   .people { display: grid; gap: 22px; align-items: stretch; }
-  .person { padding: 34px 22px 26px; text-align: center; }
+  .person { padding: 34px clamp(14px, 4vw, 22px) 26px; text-align: center; min-width: 0; }
   .lux.groom { --c1: #5a6ee0; --c2: #2b1f78; --tint: rgba(90, 110, 224, .34); --title: #dfe3ff; }
   .lux.bride { --c1: #f08bb0; --c2: #a8406f; --tint: rgba(240, 139, 176, .32); --title: #ffd9e7; }
   .lux.bride::after { animation-delay: 3.2s; }
 
-  .frame-wrap { position: relative; width: 210px; margin: 0 auto 18px; }
+  .frame-wrap { position: relative; width: min(210px, 100%); margin: 0 auto 18px; }
   .frame-wrap::before { /* soft halo behind the arch */
-    content: ""; position: absolute; left: 50%; top: 40%; width: 300px; height: 300px; translate: -50% -50%; border-radius: 50%;
+    content: ""; position: absolute; left: 50%; top: 40%; width: 140%; aspect-ratio: 1; height: auto; translate: -50% -50%; border-radius: 50%;
     background: radial-gradient(circle, var(--c1), transparent 62%); opacity: .45; z-index: -1;
     animation: breathe 4.5s ease-in-out infinite;
   }
   @keyframes breathe { 50% { opacity: .25; scale: 1.08; } }
   .frame {
-    position: relative; width: 210px; height: 262px;
+    position: relative; width: 100%; aspect-ratio: 210 / 262; height: auto;
     border-radius: 105px 105px 16px 16px; padding: 5px;
     background: linear-gradient(160deg, #fff1cf, #d4a557 22%, var(--c1) 48%, #f5dca6 70%, #8f6528);
     box-shadow: 0 0 0 1px rgba(255, 244, 220, .25), 0 0 0 8px rgba(255, 244, 220, .05), 0 24px 40px -18px var(--c2), 0 0 46px -8px var(--c1);
@@ -231,7 +233,7 @@
   .lineage .rel { display: inline-block; font-family: var(--hindi); font-size: 12.5px; letter-spacing: .12em; color: var(--title); padding: 0 10px; border-radius: 999px; background: rgba(255, 244, 220, .07); margin-bottom: 2px; }
   .lineage .of { font-family: var(--hindi); font-size: 15.5px; color: var(--text); line-height: 1.6; }
   .person .addr {
-    display: inline-flex; align-items: flex-start; gap: 8px; margin-top: 14px; padding: 8px 14px; border-radius: 14px;
+    display: inline-flex; align-items: flex-start; gap: 8px; margin-top: 14px; padding: 8px 14px; border-radius: 14px; max-width: 100%;
     font-family: var(--hindi); font-size: 13.5px; line-height: 1.6; color: var(--muted); text-align: left;
     background: rgba(10, 4, 14, .3); border: 1px solid rgba(245, 220, 166, .18);
   }
@@ -257,7 +259,7 @@
 
   /* ---------- 4. schedule ---------- */
   .events { display: grid; gap: 20px; text-align: left; }
-  .event { padding: 22px 22px 24px; }
+  .event { padding: 22px clamp(16px, 4.5vw, 22px) 24px; min-width: 0; }
   .lux {
     --c1: #e2b86f; --c2: #8f6528; --tint: rgba(226, 184, 111, .25); --title: #f5dca6;
     position: relative; overflow: hidden; isolation: isolate;
@@ -304,7 +306,7 @@
     box-shadow: 0 0 0 1px rgba(255, 244, 220, .45), 0 0 0 5px rgba(255, 244, 220, .06), 0 10px 22px -8px var(--c1);
   }
   .badge svg { width: 26px; height: 26px; fill: none; stroke: #fff4dc; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-  .event .tag { font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--title); line-height: 1.5; }
+  .event .tag { min-width: 0; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--title); line-height: 1.5; }
   .event .tag small { display: block; font-weight: 500; letter-spacing: .16em; color: var(--muted); }
   .event .date {
     margin-left: auto; flex: none; min-width: 62px; padding: 7px 10px 6px; border-radius: 14px; text-align: center;
@@ -344,22 +346,22 @@
   .ev-vivah { padding-top: 34px; }
 
   /* ---------- 5. countdown ---------- */
-  .count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .count .card { padding: 18px 6px 14px; border-radius: 14px; }
-  .count b { display: block; font-family: var(--caps); font-weight: 400; font-size: 38px; line-height: 1.1; color: var(--gold-l); }
-  .count span { font-size: 10.5px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .count { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(6px, 2.5vw, 12px); }
+  .count .card { padding: 18px 4px 14px; border-radius: 14px; }
+  .count b { display: block; font-family: var(--caps); font-weight: 400; font-size: clamp(26px, 8.5vw, 38px); line-height: 1.1; color: var(--gold-l); }
+  .count span { display: block; font-size: clamp(8.5px, 2.6vw, 10.5px); font-weight: 600; letter-spacing: clamp(.06em, .8vw, .2em); text-transform: uppercase; color: var(--muted); }
 
   /* ---------- 6. venue ---------- */
   .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 22px; }
   .chip { padding: 9px 18px; border: 1px solid var(--line); border-radius: 999px; text-align: center; }
   .chip b { display: block; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-l); }
   .chip span { font-size: 12.5px; color: var(--muted); }
-  .venue { padding: 24px 22px; text-align: left; }
+  .venue { padding: 24px clamp(16px, 4.5vw, 22px); text-align: left; }
   .venue h3 { font-family: var(--caps); font-size: 25px; line-height: 1.25; }
   .venue .hn { font-family: var(--hindi); font-size: 18px; color: var(--gold-l); }
   .venue .addr { font-family: var(--hindi); color: var(--muted); margin: 2px 0 16px; }
-  .map { width: 100%; height: 230px; border: 0; border-radius: 12px; display: block; filter: saturate(.85); background: #2a1430; }
-  .venue .btn { margin-top: 16px; }
+  .map { width: 100%; height: clamp(200px, 55vw, 300px); border: 0; border-radius: 12px; display: block; filter: saturate(.85); background: #2a1430; }
+  .venue .btn { margin-top: 16px; max-width: 100%; }
   .notes { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
   .notes h4 { margin: 0 0 8px; font-family: var(--caps); font-weight: 400; font-size: 19px; }
   .notes ul { margin: 0; padding-left: 18px; font-family: var(--hindi); font-size: 15px; color: var(--text); }
@@ -372,9 +374,9 @@
 
   /* ---------- 7. rsvp ---------- */
   .rsvp { max-width: 420px; margin: 0 auto; padding: 18px 16px 16px; text-align: left; }
-  .rsvp .row { display: grid; grid-template-columns: 1fr 92px; gap: 10px; }
+  .rsvp .row { display: grid; grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; }
   .choice { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 4px; }
-  .choice button { padding: 9px 6px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 255, 255, .03); color: var(--text); font-size: 13.5px; cursor: pointer; transition: background .2s, border-color .2s; }
+  .choice button { min-width: 0; padding: 9px 6px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 255, 255, .03); color: var(--text); font-size: 13.5px; cursor: pointer; transition: background .2s, border-color .2s; }
   .choice button[aria-pressed="true"] { background: linear-gradient(90deg, rgba(93, 33, 64, .9), rgba(168, 102, 46, .75)); border-color: var(--gold); }
   .rsvp label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-l); margin: 10px 0 4px; }
   .rsvp input, .rsvp textarea, .rsvp select {
@@ -400,8 +402,8 @@
   .family h3 { font-family: var(--hindi); font-size: 22px; color: var(--gold-l); margin-bottom: 6px; }
   .family ul { list-style: none; margin: 0; padding: 0; font-family: var(--hindi); font-size: 15.5px; }
 
-  footer { position: relative; z-index: 1; text-align: center; padding: 110px 18px 130px; }
-  footer .closing { font-family: var(--hindi); font-style: italic; font-size: 18px; line-height: 2; color: var(--text); max-width: 460px; margin: 0 auto 40px; }
+  footer { position: relative; z-index: 1; text-align: center; padding: clamp(80px, 18vw, 110px) max(16px, env(safe-area-inset-right)) calc(110px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+  footer .closing { font-family: var(--hindi); font-style: italic; font-size: clamp(16px, 4.4vw, 18px); line-height: 2; color: var(--text); max-width: 460px; margin: 0 auto 40px; }
   footer .names { font-size: clamp(44px, 12.5vw, 80px); line-height: 1.2; margin-top: 10px; padding: 0 .2em; }
   footer .date { font-size: 12px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--text); margin-top: 6px; }
   footer .tagline { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--gold); margin-top: 6px; }
@@ -441,9 +443,26 @@
     .venue { max-width: 600px; margin: 0 auto; }
     .family { grid-template-columns: 1.4fr 1fr; }
   }
+  @media (min-width: 700px), (min-resolution: 2dppx) and (min-width: 480px) {
+    .backdrop .photo { background-image: url("couple.jpg"); background-position: 50% 32%; }
+  }
   @media (max-width: 380px) {
-    .count { gap: 8px; }
-    .count b { font-size: 30px; }
+    .person .role { font-size: 28px; }
+    .person h3 { font-size: 27px; }
+    .event h3 { font-size: 23px; }
+    .event .top { gap: 10px; }
+    .badge { width: 42px; height: 42px; }
+    .badge svg { width: 22px; height: 22px; }
+    .event .date { min-width: 54px; padding: 6px 8px 5px; }
+    .event .date b { font-size: 24px; }
+    .verses { font-size: 16px; }
+    .sound { padding: 9px 14px; }
+  }
+  @media (max-height: 500px) and (orientation: landscape) {
+    .hero { padding: 40px 0 30px; }
+    .hero h1 { font-size: clamp(40px, 9vh + 4vw, 72px); line-height: 1.35; margin: 8px 0 0; }
+    .hero .om { font-size: 34px; }
+    .scroll-cue { margin-top: 20px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -483,7 +502,7 @@
     <div class="shri">॥ श्री गणेशाय नमः ॥</div>
     <div class="eyebrow">The Wedding Celebration</div>
     <div class="mandala-box"><svg class="mandala" viewBox="-100 -100 200 200" aria-hidden="true"></svg></div>
-    <div class="names script gold-text">Vikas &amp; Vindhya</div>
+    <div class="names script gold-text">Sandeep &amp; <span class="cap-a">A</span>nkita</div>
     <div class="divider" style="margin:10px auto 0"><svg><use href="#lotus"/></svg></div>
     <p class="dear" id="dear-intro"></p>
     <button class="btn" id="open-btn" type="button">Open Invitation</button>
@@ -499,8 +518,8 @@
       <div class="om">ॐ</div>
       <div class="shri">॥ श्री गणेशाय नमः ॥</div>
       <div class="eyebrow" style="margin-top:26px">Wedding Celebration</div>
-      <h1 class="script gold-text">Vikas <span class="amp">&amp;</span> Vindhya</h1>
-      <div class="when">Monday, November 30, 2026<br><span>✦</span> Baraat 6:00 PM <span>✦</span></div>
+      <h1 class="script gold-text">Sandeep <span class="amp">&amp;</span> <span class="cap-a">A</span>nkita</h1>
+      <div class="when">Tuesday, February 2, 2027<br><span>✦</span> शुभ विवाह <span>✦</span></div>
       <p class="invite" id="dear-hero">स्नेही स्वजन, ईश्वर की असीम अनुकम्पा से — together with our families, we joyfully invite you to celebrate our union.</p>
       <a class="scroll-cue" href="#blessing">Scroll to explore</a>
     </div>
@@ -532,34 +551,34 @@
     <div class="people">
       <div class="lux person groom reveal">
         <div class="frame-wrap">
-          <div class="frame"><svg class="crown"><use href="#crown"/></svg><div class="in" data-photo="groom.jpg"><span class="mono gold-text">V</span></div></div>
+          <div class="frame"><svg class="crown"><use href="#crown"/></svg><div class="in" data-photo="sandeep.jpg"><span class="mono gold-text">S</span></div></div>
           <span class="spark s1"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span><span class="spark s2"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span><span class="spark s3"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span>
         </div>
         <div class="role">the Groom</div>
-        <h3>Vikas</h3>
-        <div class="hn">चि0 विकास गुप्ता</div>
+        <h3>Sandeep</h3>
+        <div class="hn">चि0 संदीप चौधरी</div>
         <div class="rule"></div>
         <div class="lineage">
-          <div><span class="rel">सुपौत्र</span><div class="of">स्व0 गुजराती देवी एवं स्व0 भोला प्रसाद गुप्ता</div></div>
-          <div><span class="rel">सुपुत्र</span><div class="of">श्रीमती श्यामप्यारी देवी एवं राजेन्द्र प्रसाद गुप्ता</div></div>
+          <div><span class="rel">सुपौत्र</span><div class="of">स्व0 अमृता चौधरी एवं स्व0 राम मनोरथ चौधरी</div></div>
+          <div><span class="rel">सुपुत्र</span><div class="of">श्रीमती इंद्रावती चौधरी एवं श्री रामस्वरूप चौधरी</div></div>
         </div>
-        <div class="addr"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>नन्दना वार्ड पश्चिमी, बरहज, जिला– देवरिया (उ0प्र0)</span></div>
+        <div class="addr"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ग्राम– बहादुरपुर, पोस्ट– कोहरा, थाना– रुधौली, जिला– बस्ती (उ0प्र0) – 272150</span></div>
       </div>
       <div class="sang reveal"><div class="medallion"><b>&amp;</b><small>संग</small></div></div>
       <div class="lux person bride reveal">
         <div class="frame-wrap">
-          <div class="frame"><svg class="crown"><use href="#crown"/></svg><div class="in" data-photo="bride.jpg"><span class="mono gold-text">V</span></div></div>
+          <div class="frame"><svg class="crown"><use href="#crown"/></svg><div class="in" data-photo="ankita.jpg"><span class="mono gold-text">A</span></div></div>
           <span class="spark s1"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span><span class="spark s2"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span><span class="spark s3"><svg viewBox="0 0 20 20"><path d="M10 0C11 7 13 9 20 10 13 11 11 13 10 20 9 13 7 11 0 10 7 9 9 7 10 0Z"/></svg></span>
         </div>
         <div class="role">the Bride</div>
-        <h3>Vindhya</h3>
-        <div class="hn">आयु0 कु0 विंध्या गुप्ता</div>
+        <h3>Ankita</h3>
+        <div class="hn">आयु0 कु0 अंकिता चौधरी</div>
         <div class="rule"></div>
         <div class="lineage">
-          <div><span class="rel">सुपौत्री</span><div class="of">स्व0 भानमती देवी एवं स्व0 इन्द्रदेव प्रसाद गुप्ता</div></div>
-          <div><span class="rel">सुपुत्री</span><div class="of">श्रीमती सरोज देवी एवं श्री मनोज गुप्ता</div></div>
+          <div><span class="rel">सुपौत्री</span><div class="of">स्व0 रमदेई चौधरी एवं स्व0 वासुदेव चौधरी</div></div>
+          <div><span class="rel">सुपुत्री</span><div class="of">श्रीमती गायत्री देवी एवं श्री हृदयराम चौधरी</div></div>
         </div>
-        <div class="addr"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>काली मन्दिर से 100 मीटर पूरब, भटवलिया चौराहा, देवरिया, जिला– देवरिया (उ0प्र0)</span></div>
+        <div class="addr"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ग्राम– बरगदवा, पोस्ट– मड़वानगर, जिला– बस्ती (उ0प्र0) – 272001</span></div>
       </div>
     </div>
     <p class="bound reveal"><strong>के परिणय बंधन</strong>की मांगलिक बेला पर पधार कर वर-वधू को अपने स्नेहाशीष आशीर्वचनों से अभिसिंचित कर हमें अनुग्रहित करें ।</p>
@@ -574,55 +593,56 @@
       <div class="divider"><svg><use href="#lotus"/></svg></div>
     </div>
     <div class="events">
-      <article class="lux event ev-tilak reveal">
-        <div class="top">
-          <div class="badge"><svg viewBox="0 0 26 26"><path d="M13 3c2.6 3.2 2.6 5.8 0 7.6-2.6-1.8-2.6-4.4 0-7.6z"/><path d="M3 13h20c-1 5-5 8-10 8S4 18 3 13z"/><path d="M9 21l-1 2h10l-1-2"/></svg></div>
-          <div class="tag">Auspicious Beginning<small>Ceremony 01</small></div>
-          <div class="date"><b>26</b><span>Nov</span></div>
-        </div>
-        <h3>Tilak Ceremony</h3>
-        <div class="hn">शुभ तिलक</div>
-        <div class="rule"></div>
-        <p class="desc">The groom is honoured with tilak and blessings from the bride's family.</p>
-        <div class="pills"><span class="pill">Thursday</span><span class="pill hi">गुरूवार</span></div>
-      </article>
       <article class="lux event ev-haldi reveal">
         <div class="top">
           <div class="badge"><svg viewBox="0 0 26 26"><circle cx="13" cy="9" r="2.4"/><path d="M13 3.6v-1M17.6 5l.7-.7M8.4 5l-.7-.7M19 9h1M6 9H5"/><path d="M3 14h20a10 8 0 0 1-20 0z"/></svg></div>
-          <div class="tag">Purity &amp; Joy<small>Ceremony 02</small></div>
-          <div class="date"><b>28</b><span>Nov</span></div>
+          <div class="tag">Purity &amp; Joy<small>Ceremony 01</small></div>
+          <div class="date"><b>01</b><span>Feb</span></div>
         </div>
         <h3>Haldi Ceremony</h3>
         <div class="hn">शुभ हल्दी</div>
         <div class="rule"></div>
         <p class="desc">A joyful turmeric ritual filled with laughter, music and blessings.</p>
-        <div class="pills"><span class="pill">Saturday</span><span class="pill hi">शनिवार</span></div>
+        <div class="pills"><span class="pill">Monday</span><span class="pill hi">सोमवार</span></div>
       </article>
       <article class="lux event ev-vivah reveal">
         <div class="ribbon">The Big Day</div>
         <div class="top">
           <div class="badge"><svg viewBox="0 0 26 26"><path d="M5 24V12M21 24V12M3 12h20"/><path d="M5 12c0-5 3.6-8 8-9.4C17.4 4 21 7 21 12"/><path d="M13 2.6V1"/><path d="M10 24v-4a3 3 0 0 1 6 0v4"/></svg></div>
-          <div class="tag">Sacred Vows<small>Ceremony 03</small></div>
-          <div class="date"><b>30</b><span>Nov</span></div>
+          <div class="tag">Sacred Vows<small>Ceremony 02</small></div>
+          <div class="date"><b>02</b><span>Feb</span></div>
         </div>
         <h3>Wedding Ceremony</h3>
         <div class="hn">शुभ विवाह</div>
         <div class="rule"></div>
         <p class="desc">Sacred mantras, jaimala and saat phere — the beginning of a new journey.</p>
-        <div class="pills"><span class="pill">Monday</span><span class="pill hi">सोमवार</span><span class="pill accent">Baraat · 6:00 PM</span><span class="pill">Shaurya Marriage Hall</span></div>
+        <div class="pills"><span class="pill">Tuesday</span><span class="pill hi">मंगलवार</span><span class="pill">ग्राम बरगदवा, बस्ती</span></div>
         <a class="link" href="#venue">Get directions</a>
       </article>
       <article class="lux event ev-vidaai reveal">
         <div class="top">
           <div class="badge"><svg viewBox="0 0 26 26"><path d="M1 11h24"/><path d="M7 11v8h12v-8"/><path d="M8 11c0-3.4 2.2-5.6 5-6.6 2.8 1 5 3.2 5 6.6"/><path d="M13 4.4V3"/><path d="M10 19v3M16 19v3"/></svg></div>
-          <div class="tag">With Love<small>Ceremony 04</small></div>
-          <div class="date"><b>01</b><span>Dec</span></div>
+          <div class="tag">With Love<small>Ceremony 03</small></div>
+          <div class="date"><b>03</b><span>Feb</span></div>
         </div>
-        <h3>Milan &amp; Vidaai</h3>
-        <div class="hn">मिलन / विदाई</div>
+        <h3>Vidaai</h3>
+        <div class="hn">विदाई</div>
         <div class="rule"></div>
         <p class="desc">A heartfelt farewell as the bride begins her new home.</p>
-        <div class="pills"><span class="pill">Tuesday</span><span class="pill hi">मंगलवार</span></div>
+        <div class="pills"><span class="pill">Wednesday</span><span class="pill hi">बुधवार</span></div>
+      </article>
+      <article class="lux event ev-tilak reveal">
+        <div class="top">
+          <div class="badge"><svg viewBox="0 0 26 26"><path d="M13 3c2.6 3.2 2.6 5.8 0 7.6-2.6-1.8-2.6-4.4 0-7.6z"/><path d="M3 13h20c-1 5-5 8-10 8S4 18 3 13z"/><path d="M9 21l-1 2h10l-1-2"/></svg></div>
+          <div class="tag">Grand Feast<small>Ceremony 04</small></div>
+          <div class="date"><b>04</b><span>Feb</span></div>
+        </div>
+        <h3>Reception</h3>
+        <div class="hn">बहुभोज</div>
+        <div class="rule"></div>
+        <p class="desc">Join us for a celebratory feast to welcome the bride to her new home.</p>
+        <div class="pills"><span class="pill">Thursday</span><span class="pill hi">गुरूवार</span><span class="pill">ग्राम बहादुरपुर, बस्ती</span></div>
+        <a class="link" href="#venue">Get directions</a>
       </article>
     </div>
   </section>
@@ -652,35 +672,27 @@
       <div class="divider"><svg><use href="#lotus"/></svg></div>
     </div>
     <div class="chips reveal">
-      <div class="chip"><b>Tilak</b><span>Thu, 26 Nov</span></div>
-      <div class="chip"><b>Haldi</b><span>Sat, 28 Nov</span></div>
-      <div class="chip"><b>Wedding</b><span>Mon, 30 Nov · 6 PM</span></div>
-      <div class="chip"><b>Vidaai</b><span>Tue, 1 Dec</span></div>
+      <div class="chip"><b>Haldi</b><span>Mon, 1 Feb</span></div>
+      <div class="chip"><b>Wedding</b><span>Tue, 2 Feb</span></div>
+      <div class="chip"><b>Vidaai</b><span>Wed, 3 Feb</span></div>
+      <div class="chip"><b>Reception</b><span>Thu, 4 Feb</span></div>
     </div>
     <div class="card venue reveal">
-      <h3>Shaurya Marriage Hall</h3>
-      <div class="hn">शौर्य मैरेज हाल</div>
-      <div class="addr">निकट सोंदा चौराहा, सलेमपुर रोड, देवरिया</div>
-      <iframe class="map" title="Map to Shaurya Marriage Hall" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://maps.google.com/maps?q=Shaurya%20Marriage%20Hall%2C%20Salempur%20Road%2C%20Deoria&z=14&output=embed"></iframe>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shaurya+Marriage+Hall+Sonda+Chauraha+Salempur+Road+Deoria" target="_blank" rel="noopener">Get Directions</a>
-      <a class="btn ghost" href="https://maps.app.goo.gl/EbFAjEyRnWVy2Da19" target="_blank" rel="noopener" style="margin-top:10px">Our Residence</a>
-      <div class="notes">
-        <h4>Travel Notes</h4>
-        <ul>
-          <li>बारात हमारे निवास स्थान (नन्दना वार्ड पश्चिमी, बरहज) से शौर्य मैरेज हाल तक सायं 6 बजे निजि साधनो द्वार प्रस्थान करेगी</li>
-          <li>स्थल: निकट सोंदा चौराहा, सलेमपुर रोड, देवरिया</li>
-        </ul>
-      </div>
+      <h3>Wedding Venue</h3>
+      <div class="hn">शुभ विवाह · 2 फरवरी 2027</div>
+      <div class="addr">ग्राम– बरगदवा, पोस्ट– मड़वानगर, जिला– बस्ती (उ0प्र0) – 272001</div>
+      <iframe class="map" title="Map to the wedding venue, Bargadwa, Basti" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Bargadwa%2C%20Marwanagar%2C%20Basti%2C%20Uttar%20Pradesh%20272001&z=13&output=embed"></iframe>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Bargadwa+Marwanagar+Basti+Uttar+Pradesh+272001" target="_blank" rel="noopener">Get Directions</a>
     </div>
-  </section>
-
-  <section>
-    <div class="card note-card reveal">
-      <div class="h">बाल हठ –</div>
-      ना ड्यूटी, ना दफ्तर, ना कोई बहाना होगा,
-      मेरे मामा की छादी में जलूल-जलूल आना होगा....
-      <div class="sig">~ अथर्व</div>
+    <div class="card venue reveal" style="margin-top:22px">
+      <h3>Reception Venue</h3>
+      <div class="hn">बहुभोज · 4 फरवरी 2027</div>
+      <div class="addr">ग्राम– बहादुरपुर, पोस्ट– कोहरा, थाना– रुधौली, जिला– बस्ती (उ0प्र0) – 272150</div>
+      <iframe class="map" title="Map to the reception venue, Bahadurpur, Basti" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Bahadurpur%2C%20Kohra%2C%20Rudhauli%2C%20Basti%2C%20Uttar%20Pradesh%20272150&z=13&output=embed"></iframe>
+      <a class="btn" href="https://goo.gl/maps/yohA16WZ9ytjmh828" target="_blank" rel="noopener">Get Directions</a>
+      <a class="btn ghost" href="https://maps.app.goo.gl/wp2ekV2PorYEsBXT6" target="_blank" rel="noopener" style="margin-top:10px">Our Residence</a>
     </div>
   </section>
 
@@ -740,17 +752,14 @@
       <div class="card reveal">
         <h3>दर्शनाभिलाषी</h3>
         <ul>
-          <li>जयराम गुप्ता · विनोद गुप्ता</li>
-          <li>विनय गुप्ता · विवेकानन्द गुप्ता</li>
-          <li>अभिषेक गुप्ता · अंकित गुप्ता · अतुल गुप्ता</li>
-          <li>रौनक गुप्ता एवं समस्त गुप्ता परिवार व मित्रगण</li>
+          <li>समस्त चौधरी परिवार व मित्रगण</li>
         </ul>
       </div>
       <div class="card reveal">
         <h3>विनीत</h3>
         <ul>
-          <li>राजेन्द्र प्रसाद गुप्ता</li>
-          <li>जुगेश गुप्ता</li>
+          <li>श्री रामस्वरूप चौधरी</li>
+          <li>श्रीमती इंद्रावती चौधरी</li>
         </ul>
       </div>
     </div>
@@ -768,13 +777,12 @@ As we embark on this wonderful journey of lifelong companionship, let’s make b
 Your presence is the greatest gift we could ask for.&nbsp;।।</p>
   <div class="reveal">
     <div class="eyebrow">With Gratitude</div>
-    <div class="names script gold-text">Vikas &amp; Vindhya</div>
-    <div class="date">November 30, 2026</div>
-    <div class="tagline">#VikasWedsVindhya</div>
+    <div class="names script gold-text">Sandeep &amp; <span class="cap-a">A</span>nkita</div>
+    <div class="date">February 2, 2027</div>
+    <div class="tagline">#SandeepWedsAnkita</div>
     <div class="from">
-      प्रेषक – राजेन्द्र प्रसाद गुप्ता<br>
-      नन्दना वार्ड पश्चिमी, बरहज, जिला– देवरिया (उ0प्र0)<br>
-      मो0 <a href="tel:+917786906044">7786906044</a>
+      प्रेषक – रामस्वरूप चौधरी<br>
+      ग्राम– बहादुरपुर, पोस्ट– कोहरा, थाना– रुधौली, जिला– बस्ती (उ0प्र0) – 272150
     </div>
   </div>
 </footer>
@@ -848,7 +856,7 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
     }
   }
 
-  // Couple photos: drop groom.jpg / bride.jpg next to this page to replace the monograms
+  // Couple photos: sandeep.jpg / ankita.jpg next to this page to replace the monograms
   document.querySelectorAll(".frame .in[data-photo]").forEach(el => {
     const img = new Image();
     img.onload = () => { el.style.backgroundImage = `url("${el.dataset.photo}")`; el.classList.add("photo"); };
@@ -891,8 +899,8 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
   }, { threshold: .12 });
   document.querySelectorAll(".reveal").forEach(el => { if (el.id !== "hero-content") io.observe(el); });
 
-  // Countdown (30 Nov 2026, 6 PM IST)
-  const target = new Date("2026-11-30T18:00:00+05:30").getTime();
+  // Countdown (2 Feb 2027, IST)
+  const target = new Date("2027-02-02T00:00:00+05:30").getTime();
   const pad = n => String(n).padStart(2, "0");
   function tick() {
     let diff = Math.max(0, target - Date.now());
@@ -930,7 +938,7 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
     const name = $("r-name").value.trim();
     if (!name) { $("r-name").focus(); toast("Please enter your name"); return; }
     const lines = [
-      "🙏 RSVP – Vikas & Vindhya (30 Nov 2026)",
+      "🙏 RSVP – Sandeep & Ankita (2 Feb 2027)",
       `Name: ${name}`,
       attending === "yes" ? `Response: Joyfully accept ✅ (${$("r-count").value} guest/s)` : "Response: Regretfully decline 🙏",
     ];
@@ -941,7 +949,7 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
 
   // Share
   const shareUrl = () => { const u = new URL(location.href); u.searchParams.delete("to"); return u.href; };
-  const shareText = "शुभ विवाह 💍 Vikas & Vindhya · सोमवार, 30 नवम्बर 2026 · शौर्य मैरेज हाल, देवरिया";
+  const shareText = "शुभ विवाह 💍 Sandeep & Ankita · मंगलवार, 2 फरवरी 2027 · बस्ती (उ0प्र0)";
   $("share-wa").addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText + "\n" + shareUrl())}`, "_blank", "noopener");
   });
@@ -953,20 +961,20 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
   // Add to calendar (.ics)
   $("cal-btn").addEventListener("click", () => {
     const ics = [
-      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Vikas Vindhya Wedding//HI",
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Sandeep Ankita Wedding//HI",
       "BEGIN:VEVENT",
-      "UID:vikas-vindhya-wedding-20261130",
-      "DTSTAMP:20261104T000000Z",
-      "DTSTART:20261130T123000Z",
-      "DTEND:20261130T183000Z",
-      "SUMMARY:शुभ विवाह – विकास संग विंध्या",
-      "LOCATION:शौर्य मैरेज हाल\\, निकट सोंदा चौराहा\\, सलेमपुर रोड\\, देवरिया",
-      "DESCRIPTION:बारात सायं 6 बजे निवास स्थान (नन्दना वार्ड पश्चिमी\\, बरहज) से प्रस्थान करेगी।",
+      "UID:sandeep-ankita-wedding-20270202",
+      "DTSTAMP:20261206T000000Z",
+      "DTSTART;VALUE=DATE:20270202",
+      "DTEND;VALUE=DATE:20270203",
+      "SUMMARY:शुभ विवाह – संदीप संग अंकिता",
+      "LOCATION:ग्राम बरगदवा\\, पोस्ट मड़वानगर\\, जिला बस्ती (उ0प्र0) 272001",
+      "DESCRIPTION:हल्दी 1 फरवरी · विवाह 2 फरवरी · विदाई 3 फरवरी · बहुभोज 4 फरवरी 2027 (ग्राम बहादुरपुर\\, बस्ती)",
       "END:VEVENT", "END:VCALENDAR"
     ].join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = "vikas-vindhya-wedding.ics";
+    a.download = "sandeep-ankita-wedding.ics";
     a.click();
   });
 </script>
